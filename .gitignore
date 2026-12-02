@@ -1,0 +1,11 @@
+# Build output and Visual Studio state
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Local demo data; never commit account records or transaction history
+**/accounts.txt
+**/transactions.txt
